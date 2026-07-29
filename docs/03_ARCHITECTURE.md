@@ -279,6 +279,10 @@ legacy-of-infest/                      # Actual repo root
 │       │   ├── __init__.py
 │       │   ├── boss_venado.py
 │       │   └── boss_venado_scene.py
+│       ├── stage3_2_el_hall/              # STUDENT-OWNED. Jose Pablo Monestel — "3-2 El Hall" (Zone 3).
+│       │   ├── __init__.py
+│       │   ├── stage3_2_el_hall.py        # Stage3_2_ElHall class + HallSpiritLight
+│       │   └── README_template.md
 │       └── <student_assignment>/          # ONE folder per individually-assigned Stage/Boss
 │           ├── __init__.py
 │           ├── <assignment>.py
